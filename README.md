@@ -10,6 +10,27 @@ Creates and checks a website's legal pages: imprint, privacy policy (GDPR) and t
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in Arabic and German; the agent answers in your language.
 
+## Features
+
+- Creates a website's legal pages: imprint, privacy policy (GDPR) and terms and conditions.
+- Path A: analyzes your live site from its URL (cookies, trackers, embedded tools) and reports gaps before changing anything.
+- Path B: asks structured questions when there is no site yet.
+- Checks the current law instead of relying on memory.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Check the privacy policy on https://example.com
+
+> Write an imprint and privacy policy for my online shop
+
+> Which tools on my site need to be mentioned in the privacy policy?
+
+## What you get
+
+An analysis report, then the finished legal texts, ready to paste.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -36,6 +57,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+بتعمل وبتفحص الصفحات القانونية لموقعك: Impressum وسياسة الخصوصية (GDPR) والشروط. مو بديل عن محامي.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/website-legal-pages-generator-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
